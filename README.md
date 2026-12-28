@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shade_95), committed here 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Raise Season](./practice/sql/raise-season) | SQL | Medium | 2026-12-28 |
 | [No Such Address](./practice/python/no-such-address) | Python | Medium | 2026-12-27 |
 
 <!-- datadriven:index:end -->
