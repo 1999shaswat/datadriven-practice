@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shade_95), committed here 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-30 |
 | [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [What Monday Remembers](./practice/sql/what-monday-remembers) | SQL | Medium | 2026-12-29 |
 | [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |
